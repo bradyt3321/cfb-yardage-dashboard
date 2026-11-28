@@ -1,0 +1,4 @@
+game_id_oddsapi,commence_time,home,away,pull_time_utc,rush_home,rush_home_over,rush_home_under,rush_away,rush_away_over,rush_away_under,totyds_home,totyds_away,fd_spread_home,fd_total,fd_last_update
+2e180a350fe1c67db1b12cf36a1c1324,2026-11-28T23:15:00Z,Oklahoma State Cowboys,Kansas Jayhawks,2026-11-28T22:45:58+00:00,157.5,-113,-113,187.5,-113,-113,,,-6.5,65.5,
+7f3768e75aa0ea31e6a30cff6cf631be,2026-11-29T00:00:00Z,Indiana Hoosiers,Purdue Boilermakers,2026-11-28T22:45:58+00:00,199.5,-113,-113,87.5,-113,-113,,,-23.5,53.5,
+0a1027a4edb364b492a3fee67086e8bc,2026-11-29T00:00:00Z,Vanderbilt Commodores,Tennessee Volunteers,2026-11-28T22:45:58+00:00,68.5,-113,-113,200.5,-113,-113,,,13.5,42.5,
