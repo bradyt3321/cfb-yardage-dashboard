@@ -1,0 +1,5 @@
+game_id_oddsapi,commence_time,home,away,pull_time_utc,rush_home,rush_home_over,rush_home_under,rush_away,rush_away_over,rush_away_under,totyds_home,totyds_away,fd_spread_home,fd_total,fd_last_update
+426658869d8f93e891cad97029725975,2026-11-28T17:10:00Z,Ohio State Buckeyes,Michigan Wolverines,2026-11-28T17:05:58+00:00,111.5,-113,-113,112.5,-113,-113,,,-10.5,37.5,
+c58a68d46da0d0748169156702f9b4d5,2026-11-28T17:10:00Z,Syracuse Orange,Notre Dame Fighting Irish,2026-11-28T17:05:58+00:00,89.5,-113,-113,189.5,-113,-113,,,24.5,54.5,
+591a88cc16d9c5830bef16d7f522bc8a,2026-11-28T17:30:00Z,Northwestern Wildcats,Illinois Fighting Illini,2026-11-28T17:05:58+00:00,147.5,-113,-113,136.5,-113,-113,,,-5.5,47.5,
+c8b7cbe64e2914e579ab55c34db57da2,2026-11-28T17:45:00Z,Arkansas Razorbacks,LSU Tigers,2026-11-28T17:05:58+00:00,99.5,-113,-113,150.5,-113,-113,,,14.5,49.5,
