@@ -1,0 +1,5 @@
+game_id_oddsapi,commence_time,home,away,pull_time_utc,rush_home,rush_home_over,rush_home_under,rush_away,rush_away_over,rush_away_under,totyds_home,totyds_away,fd_spread_home,fd_total,fd_last_update
+483beae9e865229fff02f961536b181e,2026-11-28T20:45:00Z,Georgia Bulldogs,Georgia Tech Yellow Jackets,2026-11-28T20:41:15+00:00,241.5,-113.0,-113.0,105.5,-113.0,-113.0,,,-37.5,55.5,
+7e42ee2b96752d8e1bc6fab8c0ad998f,2026-11-28T21:00:00Z,North Texas Mean Green,UAB Blazers,2026-11-28T20:41:15+00:00,207.5,-113.0,-113.0,156.5,-113.0,-113.0,,,-2.5,44.5,
+0ebe196ce469f86aba61ded8de5fe9a8,2026-11-28T21:15:00Z,Rutgers Scarlet Knights,Michigan State Spartans,2026-11-28T20:41:15+00:00,112.5,-113.0,-113.0,127.5,-113.0,-113.0,,,2.5,45.5,
+f77049eaeb5b3c0945c4bc2790dda6e6,2026-11-28T21:15:00Z,Missouri Tigers,Oklahoma Sooners,2026-11-28T20:41:15+00:00,,,,,,,,,-1.5,41.5,
