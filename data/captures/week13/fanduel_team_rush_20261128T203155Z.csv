@@ -1,0 +1,12 @@
+game_id_oddsapi,commence_time,home,away,pull_time_utc,rush_home,rush_home_over,rush_home_under,rush_away,rush_away_over,rush_away_under,totyds_home,totyds_away,fd_spread_home,fd_total,fd_last_update
+7677bcc8f40717d8275f5fe3b5f5fb0e,2026-11-28T20:35:00Z,BYU Cougars,Cincinnati Bearcats,2026-11-28T20:31:55+00:00,199.5,-113.0,-113.0,104.5,-113.0,-113.0,,,-17.5,53.5,
+b34efc2b710eb260f25df93e02c86a0e,2026-11-28T20:35:00Z,Bowling Green Falcons,UMass Minutemen,2026-11-28T20:31:55+00:00,114.5,-113.0,-113.0,109.5,-113.0,-113.0,,,-3.5,39.5,
+be399d75e553dc20697cf8f734b0f233,2026-11-28T20:35:00Z,Delaware Blue Hens,Jacksonville State Gamecocks,2026-11-28T20:31:55+00:00,119.5,-113.0,-113.0,159.5,-113.0,-113.0,,,-3.5,57.5,
+4a15b4432ef52d1717887e5badfdc0e3,2026-11-28T20:35:00Z,Wake Forest Demon Deacons,Duke Blue Devils,2026-11-28T20:31:55+00:00,170.5,-113.0,-113.0,123.5,-113.0,-113.0,,,-14.5,55.5,
+483beae9e865229fff02f961536b181e,2026-11-28T20:40:00Z,Georgia Bulldogs,Georgia Tech Yellow Jackets,2026-11-28T20:31:55+00:00,240.5,-113.0,-113.0,107.5,-113.0,-113.0,,,-37.5,55.5,
+eb0172d64d648f5f0697ee382c039564,2026-11-28T20:40:00Z,Northern Illinois Huskies,UTEP Miners,2026-11-28T20:31:55+00:00,140.5,-113.0,-113.0,174.5,-113.0,-113.0,,,-5.5,50.5,
+20a5e90b65e1fec4a7be4a08260234a4,2026-11-28T20:40:00Z,South Florida Bulls,Tulane Green Wave,2026-11-28T20:31:55+00:00,173.5,-113.0,-113.0,114.5,-113.0,-113.0,,,-6.5,45.5,
+ab91c66dfce2e452eb546cde1cf61879,2026-11-28T20:40:00Z,UCLA Bruins,USC Trojans,2026-11-28T20:31:55+00:00,,,,,,,,,3.5,45.5,
+7e42ee2b96752d8e1bc6fab8c0ad998f,2026-11-28T21:00:00Z,North Texas Mean Green,UAB Blazers,2026-11-28T20:31:55+00:00,207.5,-113.0,-113.0,156.5,-113.0,-113.0,,,-2.5,44.5,
+0ebe196ce469f86aba61ded8de5fe9a8,2026-11-28T21:15:00Z,Rutgers Scarlet Knights,Michigan State Spartans,2026-11-28T20:31:55+00:00,112.5,-113.0,-113.0,127.5,-113.0,-113.0,,,2.5,45.5,
+f77049eaeb5b3c0945c4bc2790dda6e6,2026-11-28T21:15:00Z,Missouri Tigers,Oklahoma Sooners,2026-11-28T20:31:55+00:00,,,,,,,,,-1.5,41.5,
