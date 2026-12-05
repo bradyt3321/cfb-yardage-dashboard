@@ -1,0 +1,4 @@
+game_id_oddsapi,commence_time,home,away,pull_time_utc,rush_home,rush_home_over,rush_home_under,rush_away,rush_away_over,rush_away_under,totyds_home,totyds_away,fd_spread_home,fd_total,fd_last_update
+10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:00:00Z,Georgia Bulldogs,Texas Longhorns,2026-12-05T19:00:33+00:00,129.5,-113,-113,80.5,-113,-113,,,-7.5,43.5,
+95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,2026-12-05T19:00:33+00:00,124.5,-114,-114,72.5,-114,-114,,,-13.5,39.5,
+12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,2026-12-05T19:00:33+00:00,190.5,-114,-114,145.5,-114,-114,,,-4.5,57.5,
